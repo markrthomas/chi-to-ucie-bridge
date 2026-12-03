@@ -229,3 +229,6 @@ rr-replay:
 
 # shared swarm/infra targets (markrthomas/dv-swarm-kit)
 include swarm.mk
+
+# shared DV metrics targets: metrics dashboard rr-metrics railway-import (markrthomas/dv-swarm-kit)
+include metrics/metrics.mk
