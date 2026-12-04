@@ -29,3 +29,4 @@ verification/cocotb/coverage.dat
 /verification/random/build/
 /metrics/_capture/
 /.railway-import/
+/metrics/__pycache__/
