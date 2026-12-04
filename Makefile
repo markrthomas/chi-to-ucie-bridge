@@ -57,9 +57,7 @@ help:
 	@echo "  make rr-triage RUN=<dir> - cluster failures of a run by signature"
 	@echo "  make rr-replay - rerun verification/random/corpus.json (fixed entries must PASS)"
 	@echo "  make clean    - remove generated artifacts"
-	@echo "  swarm      Swarm A (verification) via Claude Code; swarm-rr = Swarm B (random regression); swarm-dry = show the command"
-	@echo "  batch      the Railway batch (docker/entrypoint.sh ci); board = swarm status; heavy T=<t> = one heavy target at a time"
-	@echo "  swarm-profile / swarm-kit-check   print .claude/swarm.env / check kit drift (shared kit: markrthomas/dv-swarm-kit)"
+	@$(MAKE) --no-print-directory help-kit
 
 lint:
 	$(MAKE) -C verification/directed lint
