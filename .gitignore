@@ -27,3 +27,5 @@ verification/cocotb/coverage.dat
 /verification/random/runs/
 /docker/last-run-metrics.json
 /verification/random/build/
+/metrics/_capture/
+/.railway-import/
